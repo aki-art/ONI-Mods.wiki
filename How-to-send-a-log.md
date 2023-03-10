@@ -5,4 +5,7 @@
 
 ### How to send it?
 - paste it to https://pastebin.com/
-- OR attach as file to a github issue report
+- OR attach as file to a github issue report  
+  
+**Can I just send the smaller log from the crash screen?**  
+No, that is a "strack trace"; it is helpful for Klei team, rarely to modders. Please send the complete file.  
