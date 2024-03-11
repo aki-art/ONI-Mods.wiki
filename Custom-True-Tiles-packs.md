@@ -2,7 +2,8 @@
 
 3. Place the unzipped contents to Documents\Klei\OxygenNotIncluded\mods\tile_texture_packs. 
 ![image](https://github.com/aki-art/ONI-Mods/assets/31190904/3b6a517b-2dea-4b47-98a0-b2d82b9c0a40)
- If you do not see the folder save your mod settings at least once from the Mod Menu, with "Save externally" enabled, which should be on by default. This will generate the folders.
+
+If you do not see the folder save your mod settings at least once from the Mod Menu, with "Save externally" enabled, which should be on by default. This will generate the folders.
 
 4. Edit the metadata.json with notepad or similar: you can rename your pack here. Make sure the Id here matches the folder name you made. The name can be directly english instead of STRINGS.
 
