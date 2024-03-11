@@ -12,4 +12,6 @@ If you do not see the folder save your mod settings at least once from the Mod M
 
 The game should now load it for you, you can enable the pack like the others in the Mod menu.
 
-True Tiles at this time does not load add-on packs from the Workshop, this is a planned feature for the future.
+- True Tiles at this time does not load add-on packs from the Workshop, this is a planned feature for the future.
+- rawtextures.zip has all the existing textures in it. You can also use Asset Bundle Extractor on the current mod files to extract them from the workshop mod. 
+- You can also use asset bundles if preferred, see metadata and structure of the default packs. Asset Bundles allow you to set the compression type and mip-mapping settings of the textures, which can yield better results, and also load faster on game start.
