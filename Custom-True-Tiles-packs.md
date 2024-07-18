@@ -1,3 +1,5 @@
+This feature is currently in beta, and there may be issues. For discussion, [join my Discord](https://discord.gg/NtrdDrQqyX).
+
 1. Get the MyTextures.zip from here: https://github.com/aki-art/ONI-Mods/releases/tag/v1.1.1.0-truetiles
 
 2. Create a mod
