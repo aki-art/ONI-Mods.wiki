@@ -1,4 +1,5 @@
-This feature is currently in beta, and there may be issues. For discussion, [join my Discord](https://discord.gg/NtrdDrQqyX).
+This feature is currently in beta, and there may be issues. For discussion, [join my Discord](https://discord.gg/NtrdDrQqyX).  
+I do plan on making an example add-on next week as well.  
 
 1. Get the MyTextures.zip from here: https://github.com/aki-art/ONI-Mods/releases/tag/v1.1.1.0-truetiles
 
