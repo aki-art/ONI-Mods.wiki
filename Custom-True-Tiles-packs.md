@@ -1,3 +1,5 @@
+OUTDATED FOR V1.3, i am editing this right now.
+
 1. Get the MyTextures.zip from here: https://github.com/aki-art/ONI-Mods/releases/tag/v1.1.1.0-truetiles
 
 2. Place the unzipped contents to Documents\Klei\OxygenNotIncluded\mods\tile_texture_packs. 
