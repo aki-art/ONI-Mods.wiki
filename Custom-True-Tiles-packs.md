@@ -2,7 +2,7 @@ This feature is currently in beta, and there may be issues. For discussion, [joi
 
 1. Get the MyTextures.zip from here: https://github.com/aki-art/ONI-Mods/releases/tag/v1.1.1.0-truetiles
 
-2. Create a mod
+2. Create a mod  
 You just need the mod.yaml and mod-info.yaml from here: https://github.com/Cairath/Oxygen-Not-Included-Modding/wiki/Mod-Structure
 
 Create one more folder called "true_tiles_addon" in your mod.
