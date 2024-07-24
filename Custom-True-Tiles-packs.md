@@ -17,7 +17,7 @@ If requested, i will make a more in depth tutorial on this.
 
 4. Now you can edit the textures in the textures folder. in the above github link the raw_textures.zip also has all the textures exposed to you.
 
-5. (Optional) You can upload this mod to the Workshop as any other mod!
+5. (Optional) You can upload this mod to the Workshop as any other mod! Just make sure to mark True Tiles as a dependency
 
 The game should now load it for you, you can enable the pack like the others in the Mod menu.
 
