@@ -7,4 +7,4 @@ This is a base game bug and can happen to any mod.
 (Your Steam may be installed elsewhere that is up to you to know where you put it.)
 3. Start Steam and ONI. The issue should be resolved. 
 
-if it isn't, please make a report to the [Klei Bug Tracker](https://forums.kleientertainment.com/klei-bug-tracker/): 
+if it isn't, please make a report to the [Klei Bug Tracker](https://forums.kleientertainment.com/klei-bug-tracker/).
