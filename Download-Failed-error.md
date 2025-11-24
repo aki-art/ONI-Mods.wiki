@@ -1,4 +1,4 @@
-A dialog tells you: Failed to download [mod].
+A dialog tells you: Failed to download [mod], or the mod is continually trying to update at every game start.
 
 This is a base game bug and can happen to any mod.
 
