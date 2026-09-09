@@ -3,7 +3,7 @@ Either a dialog tells you: Failed to download [mod], or the mod is continually t
 This is a base game bug and can happen to any mod.
 
 **First thing to try:**
-1. Press ESC when the dialog to restart comes up, this closes it without a restart. 
+1. Press ESC when the dialog to restart comes up, this closes it without a restart and you can continue playing. 
 
 **If it continues to bother you:**
 1. Exit Steam **entirely**. (click Steam menu → Exit)
