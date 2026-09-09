@@ -1,5 +1,4 @@
 Either a dialog tells you: Failed to download [mod], or the mod is continually trying to update at every game start.
-Or the game keeps prompting you to restart over and over.
 
 This is a base game bug and can happen to any mod.
 
